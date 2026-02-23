@@ -7,14 +7,11 @@ import {
   TouchableOpacity,
 } from 'react-native';
 import { styles } from './styles';
-import axios from 'axios';
 import { ArticleType } from '../../types/ArticleType';
 import { getData } from '../../utils/helpers/apiService';
-import { NavigationProp, useNavigation } from '@react-navigation/native';
+import { useNavigation } from '@react-navigation/native';
 import ScreenNames from '../../Navigation/ScreenNames';
-import { MainStackParamList } from '../../Navigation/MainStack';
 import StackNames from '../../Navigation/Stacks/StackNames';
-
 export default function MainNews() {
   const [topNews, setTopNews] = useState([]);
 
